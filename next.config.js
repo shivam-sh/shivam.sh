@@ -19,12 +19,6 @@ const nextConfig = {
   redirects: async () => {
     return [
       {
-        // redirect /content/* to {GHOST_URL}/content/*
-        source: '/content/:slug*',
-        destination: `${process.env.GHOST_URL}/content/:slug*`,
-        permanent: true
-      },
-      {
         // redirect /ghost to {GHOST_URL}/ghost
         source: '/ghost',
         destination: `${process.env.GHOST_URL}/ghost`,
